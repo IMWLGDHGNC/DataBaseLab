@@ -40,7 +40,9 @@ class Cursor:
         try:
             self.raw.execute(sql.replace("%s", "?"), tuple(x.isoformat() if isinstance(x,date) and not isinstance(x,datetime) else x for x in params))
         except pyodbc.Error as exc:
-            (ROOT/'output/week10/driver-private.txt').write_text(str(exc), encoding='utf-8')
+            log_path = ROOT / "output" / "week10" / "driver-private.txt"
+            log_path.parent.mkdir(parents=True, exist_ok=True)
+            log_path.write_text(str(exc), encoding="utf-8")
             numbers = [int(n) for n in re.findall(r"\((\d+)\)", str(exc))]
             known = {2601,2627,547,515,8115,1205,1222,51701,51801,51802,51803,51804,51811,51812,59000}
             number = next((n for n in numbers if n in known), 20009)
