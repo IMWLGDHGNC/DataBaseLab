@@ -1,0 +1,318 @@
+{
+  "round": 2,
+  "sqlServerVersion": "16.0.1000.6",
+  "sqlSha256": "fd053058183c0da350abb2e0f6f724c449371178efeac320fbae23f3f891f416",
+  "executable": 14,
+  "correct": 14,
+  "results": [
+    {
+      "id": "Q01",
+      "status": "executed",
+      "correct": true,
+      "columns": [
+        "ProductID",
+        "ProductName",
+        "CurrentPrice"
+      ],
+      "rows": [
+        [
+          "S00",
+          "卫龙大面筋",
+          2.00
+        ],
+        [
+          "S01",
+          "百事可乐罐装",
+          4.40
+        ],
+        [
+          "W14Z0",
+          "模拟玉米脆",
+          5.00
+        ]
+      ]
+    },
+    {
+      "id": "Q02",
+      "status": "executed",
+      "correct": true,
+      "columns": [
+        "ProductID",
+        "ProductName",
+        "CategoryName"
+      ],
+      "rows": [
+        [
+          "S01",
+          "百事可乐罐装",
+          "饮品"
+        ]
+      ]
+    },
+    {
+      "id": "Q03",
+      "status": "executed",
+      "correct": true,
+      "columns": [
+        "ProductID",
+        "OnHandQty"
+      ],
+      "rows": [
+        [
+          "S00",
+          497
+        ],
+        [
+          "S01",
+          289
+        ],
+        [
+          "S02",
+          37
+        ],
+        [
+          "W14Z0",
+          0
+        ]
+      ]
+    },
+    {
+      "id": "Q04",
+      "status": "executed",
+      "correct": true,
+      "columns": [
+        "ProductID",
+        "AvailableQty"
+      ],
+      "rows": [
+        [
+          "S00",
+          497
+        ],
+        [
+          "S01",
+          286
+        ],
+        [
+          "S02",
+          0
+        ],
+        [
+          "W14Z0",
+          0
+        ]
+      ]
+    },
+    {
+      "id": "Q05",
+      "status": "executed",
+      "correct": true,
+      "columns": [
+        "ProductID",
+        "SoldQty",
+        "SalesAmount"
+      ],
+      "rows": [
+        [
+          "S00",
+          3,
+          5.50
+        ],
+        [
+          "S01",
+          11,
+          48.40
+        ],
+        [
+          "S02",
+          3,
+          16.50
+        ],
+        [
+          "W14Z0",
+          0,
+          0.00
+        ]
+      ]
+    },
+    {
+      "id": "Q06",
+      "status": "executed",
+      "correct": true,
+      "columns": [
+        "SalesOrderID",
+        "CompletedAt",
+        "TotalAmount"
+      ],
+      "rows": [
+        [
+          "ST00",
+          "2026-09-16T10:30:00",
+          48.00
+        ],
+        [
+          "ST01",
+          "2026-09-16T11:25:00",
+          16.50
+        ],
+        [
+          "W14E17",
+          "2026-09-17T23:59:59",
+          1.50
+        ]
+      ]
+    },
+    {
+      "id": "Q07",
+      "status": "executed",
+      "correct": true,
+      "columns": [
+        "AverageOrderAmount"
+      ],
+      "rows": [
+        [
+          17.60
+        ]
+      ]
+    },
+    {
+      "id": "Q08",
+      "status": "executed",
+      "correct": true,
+      "columns": [
+        "CustomerID"
+      ],
+      "rows": [
+        [
+          "C02"
+        ]
+      ]
+    },
+    {
+      "id": "Q09",
+      "status": "executed",
+      "correct": true,
+      "columns": [
+        "SupplierID",
+        "ReceivedOrderCount",
+        "TotalCost"
+      ],
+      "rows": [
+        [
+          "SUP00",
+          1,
+          788.00
+        ],
+        [
+          "SUP01",
+          1,
+          650.00
+        ],
+        [
+          "W14SUP0",
+          0,
+          0.00
+        ]
+      ]
+    },
+    {
+      "id": "Q10",
+      "status": "executed",
+      "correct": true,
+      "columns": [
+        "ProductID",
+        "SoldQty"
+      ],
+      "rows": [
+        [
+          "S01",
+          11
+        ]
+      ]
+    },
+    {
+      "id": "Q11",
+      "status": "executed",
+      "correct": true,
+      "columns": [
+        "SalesOrderID",
+        "Amount",
+        "ResultAt"
+      ],
+      "rows": [
+        [
+          "ST02",
+          11.00,
+          "2026-09-17T17:05:00"
+        ]
+      ]
+    },
+    {
+      "id": "Q12",
+      "status": "executed",
+      "correct": true,
+      "columns": [
+        "ProductID",
+        "SoldQty"
+      ],
+      "rows": [
+        [
+          "S01",
+          11
+        ],
+        [
+          "S00",
+          3
+        ],
+        [
+          "S02",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "Q13",
+      "status": "executed",
+      "correct": true,
+      "columns": [
+        "SalesDate",
+        "OrderCount",
+        "DailySalesAmount",
+        "CumulativeSalesAmount"
+      ],
+      "rows": [
+        [
+          "2026-09-16",
+          2,
+          64.50,
+          64.50
+        ],
+        [
+          "2026-09-17",
+          1,
+          1.50,
+          66.00
+        ],
+        [
+          "2026-09-18",
+          1,
+          4.40,
+          70.40
+        ]
+      ]
+    },
+    {
+      "id": "Q14",
+      "status": "executed",
+      "correct": true,
+      "columns": [
+        "ProductID"
+      ],
+      "rows": [
+        [
+          "W14Z0"
+        ]
+      ]
+    }
+  ]
+}

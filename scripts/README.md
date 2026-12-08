@@ -62,3 +62,7 @@ powershell.exe -NoProfile -File .\scripts\Invoke-LabSql.ps1 -Database $db -Input
 ## 第13周双会话复现
 
 按前三周的安装顺序准备独立库，现有安装脚本会加载包含第13周更新的过程。运行 [Test-Week13.py](../tests/Test-Week13.py) 自动重放 A/B 步骤，或按[第13周说明](../docs/week13/README.md)在查询窗口运行。实验表、演示单据和锁观测由专项单独执行。
+
+## 第14周自然语言转 SQL
+
+[Generate-Week14.py](Generate-Week14.py)以 Codex CLI 分轮调用模型并保存原始响应和 SQL。[Test-Week14.ps1](Test-Week14.ps1)在专用 LocalDB 样例库执行已核对的只读查询，比较固定期待值。配置和运行顺序见[第14周说明](../docs/week14/README.md)。
