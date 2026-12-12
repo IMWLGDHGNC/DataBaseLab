@@ -1,6 +1,6 @@
 # SQL 导航
 
-本目录保存 v0.1 原型、v1.0 应用基线及 v2.0 第10至13周的 SQL。当前 Web 安装流程加载第10至12周目录的对象，订单和采购过程已包含第13周的并发改进。Linux 部署见[应用手册](../app/README.md)，Windows 专项复现见[LocalDB 指南](../docs/guides/本地SQL环境.md)。
+本目录保存 v0.1 原型、v1.0 应用基线、v2.0 第10至13周及第14周查询实验的 SQL。当前 Web 安装流程加载第10至12周目录的对象，订单和采购过程已包含第13周的并发改进。Linux 部署见[应用手册](../app/README.md)，Windows 专项复现见[LocalDB 指南](../docs/guides/本地SQL环境.md)。
 
 ## 文件用途
 
@@ -76,3 +76,7 @@ v1.0之后执行 [week10/migration.sql](week10/migration.sql) → [function.sql]
 新库按现有顺序安装。已安装前一版第12周对象的库先重装 [procedure.sql](week10/procedure.sql)，再重装 [restock_transaction.sql](week12/restock_transaction.sql)。两个过程先获取商品键，订单完成按商品和批次编号依序更新。原有事务级应用锁和应用授权继续生效。
 
 专用样例库按 [第13周 A/B 操作表](../docs/week13/README.md#手工重放库存锁实验)运行 [初始化](week13/setup.sql)、各场景 A/B SQL、[锁观察](week13/observe.sql)、[状态查询](week13/state.sql)和[清理](week13/cleanup.sql)。`business_*` 脚本调用实际订单和采购过程。[第三阶段复现](../docs/guides/本地SQL环境.md#第13周与第三阶段复现)提供统一执行入口。
+
+## 第14周 自然语言转 SQL
+
+全新样例库装好第10至12周对象后执行[边界样例与查询授权](week14/setup.sql)。[首轮](week14/round-1.sql)和[第二轮](week14/round-2.sql)为保存的模型输出，由[第14周执行脚本](../scripts/Test-Week14.ps1)按题号拆分、执行及核对。详见[第14周说明](../docs/week14/README.md)。

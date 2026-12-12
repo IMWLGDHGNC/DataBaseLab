@@ -1,6 +1,6 @@
 # DataBaseLab · 零食网店数据库应用 v2.0
 
-**v2.0 第三阶段评审版。** 在第5–9周 v1.0 的 ER 审查、规范化和 Web 应用基础上，第10至13周完成过程、函数、触发器、高级查询及业务事务，并验证锁等待、隔离级别、死锁和并发订单。使用 **SQL Server 2022 + Flask + pymssql**。v1.0 基线为15张业务表、106个业务字段及46行样例，第三阶段新增字段及审计辅助表。组员人工审核待确认。
+**v2.0 数据库及 Web 应用。** 在第5–9周 v1.0 的 ER 审查、规范化和 Web 应用基础上，第10至13周完成过程、函数、触发器、高级查询、业务事务及并发实验。第14周以此基线进行两轮自然语言转 SQL 实验。使用 **SQL Server 2022 + Flask + pymssql**。第14周人工审核已通过，第5至13周逐项审核待确认。
 
 ## 功能与流程
 
@@ -48,6 +48,7 @@ DataBaseLab/
 | [第11周](docs/week11/README.md) / [验证结果](result/week11/README.md) | 库存审计、完成触发器及三类窗口查询 |
 | [第12周](docs/week12/README.md) / [验证结果](result/week12/README.md) | 商品分类递归、订单完成与补货入库事务 |
 | [第13周](docs/week13/README.md) / [验证结果](result/week13/README.md) | 锁等待、隔离级别、死锁、统一访问顺序和真实业务并发 |
+| [第14周](docs/week14/README.md) / [验证结果](result/week14/README.md) | 14 道业务问题、两轮自然语言转 SQL、逐题实测与提示迭代 |
 | [第三阶段报告](docs/reports/第三阶段报告.md) | 第10至13周对象、实验流程、结果与组员补写入口 |
 | [组内分工](docs/submission/组内分工.md) / [ai_log.md](ai_log.md) | 实际贡献、AI辅助与审核记录 |
 
