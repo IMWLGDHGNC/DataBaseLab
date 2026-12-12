@@ -17,6 +17,7 @@
 | [Run-Week10.ps1](Run-Week10.ps1) | Windows 复现第10至13周的起点 | 新建独立库，准备 v1.0 基线并安装第10周 SQL |
 | [Run-Week11.ps1](Run-Week11.ps1) | 已安装第10周 | 在同一实验库安装触发器并展示窗口查询 |
 | [Run-Week12.ps1](Run-Week12.ps1) | 已安装第10、11周 | 在同一实验库更新订单过程并安装递归、补货入库和授权 |
+| [Run-Week15.ps1](Run-Week15.ps1) | 生成 90 天商品销量 | 新建独立库、装载模拟历史、对账并导出完整数据、训练集和测试集 |
 | [Run-Week7-Server.sh](Run-Week7-Server.sh) | 在授权的 Linux 服务器部署当前 Web 应用 | 在独立库准备 v1.0 基线、受限登录和私有配置，再安装第10至12周应用对象 |
 | [Start-Week7-Web.sh](Start-Week7-Web.sh) | Web 部署输出 `WEEK7_DEPLOY_PREP_PASS` 后 | 使用私有配置启动监听环回地址的服务，详见[应用手册](../app/README.md) |
 
@@ -66,3 +67,9 @@ powershell.exe -NoProfile -File .\scripts\Invoke-LabSql.ps1 -Database $db -Input
 ## 第14周自然语言转 SQL
 
 [Generate-Week14.py](Generate-Week14.py)以 Codex CLI 分轮调用模型并保存原始响应和 SQL。[Test-Week14.ps1](Test-Week14.ps1)在专用 LocalDB 样例库执行已核对的只读查询，比较固定期待值。配置和运行顺序见[第14周说明](../docs/week14/README.md)。
+
+## 第15周销量数据集
+
+在已初始化 LocalDB 的环境从仓库根目录执行 `./scripts/Run-Week15.ps1`。脚本用 [Generate-Week15.py](Generate-Week15.py) 生成模拟历史，通过 SqlClient 装载并查询，再用 [Test-Week15.py](../tests/Test-Week15.py) 独立核对和导出。各次产物保存在 `output/week15/<本次库名>/`。数据生成及验算使用 Python 标准库，详见[第15周说明](../docs/week15/README.md)。
+
+直接运行 `python -X utf8 tests/Test-Week15.py` 可离线复核仓库中的三份 CSV 和质量摘要。可选的 [Plot-Week15.py](Plot-Week15.py) 从公开 CSV 重绘日销量图，需 Matplotlib 和微软雅黑字体，默认输出到 `output/week15/daily-sales.png`。

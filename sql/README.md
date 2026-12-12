@@ -1,6 +1,6 @@
 # SQL 导航
 
-本目录保存 v0.1 原型、v1.0 应用基线、v2.0 第10至13周及第14周查询实验的 SQL。当前 Web 安装流程加载第10至12周目录的对象，订单和采购过程已包含第13周的并发改进。Linux 部署见[应用手册](../app/README.md)，Windows 专项复现见[LocalDB 指南](../docs/guides/本地SQL环境.md)。
+本目录保存 v0.1 原型、v1.0 应用基线、v2.0 第10至13周及第14、15周数据实验的 SQL。当前 Web 安装流程加载第10至12周目录的对象，订单和采购过程已包含第13周的并发改进。Linux 部署见[应用手册](../app/README.md)，Windows 专项复现见[LocalDB 指南](../docs/guides/本地SQL环境.md)。
 
 ## 文件用途
 
@@ -80,3 +80,13 @@ v1.0之后执行 [week10/migration.sql](week10/migration.sql) → [function.sql]
 ## 第14周 自然语言转 SQL
 
 全新样例库装好第10至12周对象后执行[边界样例与查询授权](week14/setup.sql)。[首轮](week14/round-1.sql)和[第二轮](week14/round-2.sql)为保存的模型输出，由[第14周执行脚本](../scripts/Test-Week14.ps1)按题号拆分、执行及核对。详见[第14周说明](../docs/week14/README.md)。
+
+## 第15周 销量数据集
+
+运行 [Run-Week15.ps1](../scripts/Run-Week15.ps1) 新建独立的 v2.0 样例库。第14周和本周各用一份新库。安装第10至12周对象后按以下顺序运行。
+
+1. [history.sql](week15/history.sql) 接收脚本绑定的 `@history` JSON 参数，在事务内装载模拟商品、采购、库存、订单、支付及预留。脚本拒绝重复装载。
+2. [feature_dataset.sql](week15/feature_dataset.sql) 创建 `dbo.vw_Week15Dataset`，按完成日汇总销量，补零并计算期初库存。
+3. [quality_check.sql](week15/quality_check.sql) 检查商品日唯一性、日期、时间划分及批次余额，用出库流水逐行核对销量，返回含完整行集的 JSON。
+
+运行步骤、查询示例及字段口径见[第15周说明](../docs/week15/README.md)。

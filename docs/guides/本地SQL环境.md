@@ -91,6 +91,10 @@ RCSI 使用目标库当前设置。复现开启时的对照，可在另一份专
 ALTER DATABASE [<独立样例库名>] SET READ_COMMITTED_SNAPSHOT ON;
 ```
 
+## 第15周销量数据集复现
+
+在初始化好的 LocalDB 上，从仓库根目录运行 `./scripts/Run-Week15.ps1`。脚本用 Windows 集成身份验证新建样例库，依次安装第10、11、12周对象，再装载模拟历史、核对并导出。数据准备需要 Python 3.12 或 3.13，使用标准库。看到 `WEEK15_PASS SQL` 后可在本次库查询 `dbo.vw_Week15Dataset`，详见[字段字典与复现](../week15/README.md)。
+
 ## 第二阶段 v1.0 基线复现
 
 初始化LocalDB后，在仓库根目录运行：
