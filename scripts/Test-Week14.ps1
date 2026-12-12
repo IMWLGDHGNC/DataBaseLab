@@ -31,6 +31,11 @@ function Test-ResultRows($Actual, $Expected) {
             $want = $Expected[$row][$column]
             $got = $Actual[$row][$column]
             if ($want -is [datetime]) { $want = $want.ToString("yyyy-MM-dd'T'HH:mm:ss", $culture) }
+            # JSON numbers arrive as Double. Compare the round-trip decimal text
+            # to SQL money values without importing binary noise or rounding cents.
+            if ($want -is [double] -and $got -is [decimal]) {
+                $want = [decimal]::Parse($want.ToString('R', $culture), [Globalization.NumberStyles]::Float, $culture)
+            }
             if ($want -is [string]) {
                 if ($got -isnot [string] -or $got -cne $want) { return $false }
             } elseif ($null -eq $got -or $got -is [string] -or $got -ne $want) {
