@@ -2,6 +2,10 @@
 
 本目录按验证对应的代码版本保存实测证据。当前全量复跑见[第三阶段 Windows 验收](third-stage/windows-20261128/README.md)。各周运行步骤见[脚本导航](../scripts/README.md)，安装顺序见 [SQL 导航](../sql/README.md)。
 
+## 第15周销量数据集构造
+
+[第15周结果](week15/README.md)包含 6 款模拟茶饮连续 90 天的[完整数据](week15/dataset.csv)、[训练集](week15/train.csv)、[测试集](week15/test.csv)和[质量摘要](week15/quality.json)。共 540 行、5,038 杯，订单明细与库存出库流水逐日相符。人工审核已通过。
+
 ## 第14周自然语言转 SQL
 
 [第14周结果](week14/README.md)记录同一批 14 道业务问题的两轮模型运行、逐题结果、提示调整和查询结果截图。两轮各 14/14，人工审核已通过。

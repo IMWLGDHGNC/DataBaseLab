@@ -1,0 +1,136 @@
+{
+  "database": {
+    "sql_server": "16.0.1000.6",
+    "orders": 2666,
+    "items": 3517,
+    "allocations": 3536,
+    "batches": 78,
+    "shipped_cups": 5038,
+    "closing_stock": 593,
+    "reserved_cups": 4,
+    "statuses": [
+      {
+        "status": "已取消",
+        "orders": 23
+      },
+      {
+        "status": "已完成",
+        "orders": 2641
+      },
+      {
+        "status": "待出库",
+        "orders": 1
+      },
+      {
+        "status": "待支付",
+        "orders": 1
+      }
+    ]
+  },
+  "validation": {
+    "rows_recomputed": 540,
+    "distinct_product_dates": 540,
+    "overlap_dates": 0,
+    "makeup_workdays": [
+      "2026-09-20",
+      "2026-10-10"
+    ],
+    "cups_by_order_status": {
+      "已完成": 5038,
+      "已取消": 45,
+      "待支付": 2,
+      "待出库": 2
+    },
+    "multi_lot_completed_items": 19,
+    "received_cups": 5631,
+    "sales_minus_shipped": 0,
+    "stock_difference": 0
+  },
+  "dataset": {
+    "rows": 540,
+    "first": "2026-09-13",
+    "last": "2026-12-11",
+    "cups": 5038,
+    "zero_rows": 14
+  },
+  "train": {
+    "rows": 432,
+    "first": "2026-09-13",
+    "last": "2026-11-23",
+    "cups": 4079,
+    "zero_rows": 12
+  },
+  "test": {
+    "rows": 108,
+    "first": "2026-11-24",
+    "last": "2026-12-11",
+    "cups": 959,
+    "zero_rows": 2
+  },
+  "day_types": {
+    "工作日": {
+      "days": 61,
+      "cups": 2881,
+      "cups_per_day": 47.23
+    },
+    "周末": {
+      "days": 19,
+      "cups": 1274,
+      "cups_per_day": 67.05
+    },
+    "节假日": {
+      "days": 10,
+      "cups": 883,
+      "cups_per_day": 88.3
+    }
+  },
+  "products": {
+    "W15T01": {
+      "rows": 90,
+      "first": "2026-09-13",
+      "last": "2026-12-11",
+      "cups": 1296,
+      "zero_rows": 1
+    },
+    "W15T02": {
+      "rows": 90,
+      "first": "2026-09-13",
+      "last": "2026-12-11",
+      "cups": 1058,
+      "zero_rows": 1
+    },
+    "W15T03": {
+      "rows": 90,
+      "first": "2026-09-13",
+      "last": "2026-12-11",
+      "cups": 942,
+      "zero_rows": 1
+    },
+    "W15T04": {
+      "rows": 90,
+      "first": "2026-09-13",
+      "last": "2026-12-11",
+      "cups": 771,
+      "zero_rows": 2
+    },
+    "W15T05": {
+      "rows": 90,
+      "first": "2026-09-13",
+      "last": "2026-12-11",
+      "cups": 573,
+      "zero_rows": 1
+    },
+    "W15T06": {
+      "rows": 90,
+      "first": "2026-09-13",
+      "last": "2026-12-11",
+      "cups": 398,
+      "zero_rows": 8
+    }
+  },
+  "sha256_utf8_lf": {
+    "dataset.csv": "23e8c0b14a1b17f3b3af7dc4b61a2fe97b393588149ec714ef8a28ffff406774",
+    "train.csv": "47b6d9d3a0cf9e4a1e0e23a9f6907e60ef4b4e08f800fb5aa27b02292c7061cd",
+    "test.csv": "6ba86581ab2a20a05eeb0312e829ad7957e258aa981bc38f313aba357c82e51f"
+  }
+}
