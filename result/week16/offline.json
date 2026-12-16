@@ -1,0 +1,669 @@
+{
+  "data_sha256": "1b1f3d6e038a41e6afa2c82a75bd8c9eb6734f75c89cf12d164ecd0c8145396c",
+  "first_date": "2026-09-13",
+  "last_date": "2026-12-11",
+  "forecast_date": "2026-12-12",
+  "rows": 540,
+  "zero_sales_rows": 14,
+  "model": "OLS(day_index) per product v1",
+  "mae": 2.862888,
+  "evaluation": [
+    {
+      "product_id": "W15T01",
+      "sales_date": "2026-11-24",
+      "actual": 15,
+      "predicted": 14.296166
+    },
+    {
+      "product_id": "W15T01",
+      "sales_date": "2026-11-25",
+      "actual": 19,
+      "predicted": 14.294767
+    },
+    {
+      "product_id": "W15T01",
+      "sales_date": "2026-11-26",
+      "actual": 18,
+      "predicted": 14.293368
+    },
+    {
+      "product_id": "W15T01",
+      "sales_date": "2026-11-27",
+      "actual": 15,
+      "predicted": 14.291969
+    },
+    {
+      "product_id": "W15T01",
+      "sales_date": "2026-11-28",
+      "actual": 12,
+      "predicted": 14.290571
+    },
+    {
+      "product_id": "W15T01",
+      "sales_date": "2026-11-29",
+      "actual": 22,
+      "predicted": 14.289172
+    },
+    {
+      "product_id": "W15T01",
+      "sales_date": "2026-11-30",
+      "actual": 19,
+      "predicted": 14.287773
+    },
+    {
+      "product_id": "W15T01",
+      "sales_date": "2026-12-01",
+      "actual": 9,
+      "predicted": 14.286374
+    },
+    {
+      "product_id": "W15T01",
+      "sales_date": "2026-12-02",
+      "actual": 8,
+      "predicted": 14.284975
+    },
+    {
+      "product_id": "W15T01",
+      "sales_date": "2026-12-03",
+      "actual": 18,
+      "predicted": 14.283577
+    },
+    {
+      "product_id": "W15T01",
+      "sales_date": "2026-12-04",
+      "actual": 16,
+      "predicted": 14.282178
+    },
+    {
+      "product_id": "W15T01",
+      "sales_date": "2026-12-05",
+      "actual": 15,
+      "predicted": 14.280779
+    },
+    {
+      "product_id": "W15T01",
+      "sales_date": "2026-12-06",
+      "actual": 16,
+      "predicted": 14.27938
+    },
+    {
+      "product_id": "W15T01",
+      "sales_date": "2026-12-07",
+      "actual": 15,
+      "predicted": 14.277981
+    },
+    {
+      "product_id": "W15T01",
+      "sales_date": "2026-12-08",
+      "actual": 11,
+      "predicted": 14.276583
+    },
+    {
+      "product_id": "W15T01",
+      "sales_date": "2026-12-09",
+      "actual": 15,
+      "predicted": 14.275184
+    },
+    {
+      "product_id": "W15T01",
+      "sales_date": "2026-12-10",
+      "actual": 10,
+      "predicted": 14.273785
+    },
+    {
+      "product_id": "W15T01",
+      "sales_date": "2026-12-11",
+      "actual": 10,
+      "predicted": 14.272386
+    },
+    {
+      "product_id": "W15T02",
+      "sales_date": "2026-11-24",
+      "actual": 7,
+      "predicted": 10.102113
+    },
+    {
+      "product_id": "W15T02",
+      "sales_date": "2026-11-25",
+      "actual": 7,
+      "predicted": 10.05354
+    },
+    {
+      "product_id": "W15T02",
+      "sales_date": "2026-11-26",
+      "actual": 10,
+      "predicted": 10.004968
+    },
+    {
+      "product_id": "W15T02",
+      "sales_date": "2026-11-27",
+      "actual": 11,
+      "predicted": 9.956396
+    },
+    {
+      "product_id": "W15T02",
+      "sales_date": "2026-11-28",
+      "actual": 23,
+      "predicted": 9.907824
+    },
+    {
+      "product_id": "W15T02",
+      "sales_date": "2026-11-29",
+      "actual": 16,
+      "predicted": 9.859251
+    },
+    {
+      "product_id": "W15T02",
+      "sales_date": "2026-11-30",
+      "actual": 13,
+      "predicted": 9.810679
+    },
+    {
+      "product_id": "W15T02",
+      "sales_date": "2026-12-01",
+      "actual": 13,
+      "predicted": 9.762107
+    },
+    {
+      "product_id": "W15T02",
+      "sales_date": "2026-12-02",
+      "actual": 9,
+      "predicted": 9.713535
+    },
+    {
+      "product_id": "W15T02",
+      "sales_date": "2026-12-03",
+      "actual": 9,
+      "predicted": 9.664962
+    },
+    {
+      "product_id": "W15T02",
+      "sales_date": "2026-12-04",
+      "actual": 13,
+      "predicted": 9.61639
+    },
+    {
+      "product_id": "W15T02",
+      "sales_date": "2026-12-05",
+      "actual": 9,
+      "predicted": 9.567818
+    },
+    {
+      "product_id": "W15T02",
+      "sales_date": "2026-12-06",
+      "actual": 13,
+      "predicted": 9.519246
+    },
+    {
+      "product_id": "W15T02",
+      "sales_date": "2026-12-07",
+      "actual": 15,
+      "predicted": 9.470673
+    },
+    {
+      "product_id": "W15T02",
+      "sales_date": "2026-12-08",
+      "actual": 9,
+      "predicted": 9.422101
+    },
+    {
+      "product_id": "W15T02",
+      "sales_date": "2026-12-09",
+      "actual": 11,
+      "predicted": 9.373529
+    },
+    {
+      "product_id": "W15T02",
+      "sales_date": "2026-12-10",
+      "actual": 8,
+      "predicted": 9.324957
+    },
+    {
+      "product_id": "W15T02",
+      "sales_date": "2026-12-11",
+      "actual": 7,
+      "predicted": 9.276384
+    },
+    {
+      "product_id": "W15T03",
+      "sales_date": "2026-11-24",
+      "actual": 8,
+      "predicted": 9.494914
+    },
+    {
+      "product_id": "W15T03",
+      "sales_date": "2026-11-25",
+      "actual": 9,
+      "predicted": 9.464333
+    },
+    {
+      "product_id": "W15T03",
+      "sales_date": "2026-11-26",
+      "actual": 8,
+      "predicted": 9.433752
+    },
+    {
+      "product_id": "W15T03",
+      "sales_date": "2026-11-27",
+      "actual": 8,
+      "predicted": 9.403172
+    },
+    {
+      "product_id": "W15T03",
+      "sales_date": "2026-11-28",
+      "actual": 19,
+      "predicted": 9.372591
+    },
+    {
+      "product_id": "W15T03",
+      "sales_date": "2026-11-29",
+      "actual": 13,
+      "predicted": 9.34201
+    },
+    {
+      "product_id": "W15T03",
+      "sales_date": "2026-11-30",
+      "actual": 7,
+      "predicted": 9.311429
+    },
+    {
+      "product_id": "W15T03",
+      "sales_date": "2026-12-01",
+      "actual": 9,
+      "predicted": 9.280849
+    },
+    {
+      "product_id": "W15T03",
+      "sales_date": "2026-12-02",
+      "actual": 6,
+      "predicted": 9.250268
+    },
+    {
+      "product_id": "W15T03",
+      "sales_date": "2026-12-03",
+      "actual": 10,
+      "predicted": 9.219687
+    },
+    {
+      "product_id": "W15T03",
+      "sales_date": "2026-12-04",
+      "actual": 7,
+      "predicted": 9.189106
+    },
+    {
+      "product_id": "W15T03",
+      "sales_date": "2026-12-05",
+      "actual": 15,
+      "predicted": 9.158526
+    },
+    {
+      "product_id": "W15T03",
+      "sales_date": "2026-12-06",
+      "actual": 12,
+      "predicted": 9.127945
+    },
+    {
+      "product_id": "W15T03",
+      "sales_date": "2026-12-07",
+      "actual": 15,
+      "predicted": 9.097364
+    },
+    {
+      "product_id": "W15T03",
+      "sales_date": "2026-12-08",
+      "actual": 11,
+      "predicted": 9.066784
+    },
+    {
+      "product_id": "W15T03",
+      "sales_date": "2026-12-09",
+      "actual": 3,
+      "predicted": 9.036203
+    },
+    {
+      "product_id": "W15T03",
+      "sales_date": "2026-12-10",
+      "actual": 9,
+      "predicted": 9.005622
+    },
+    {
+      "product_id": "W15T03",
+      "sales_date": "2026-12-11",
+      "actual": 9,
+      "predicted": 8.975041
+    },
+    {
+      "product_id": "W15T04",
+      "sales_date": "2026-11-24",
+      "actual": 5,
+      "predicted": 8.336072
+    },
+    {
+      "product_id": "W15T04",
+      "sales_date": "2026-11-25",
+      "actual": 0,
+      "predicted": 8.322068
+    },
+    {
+      "product_id": "W15T04",
+      "sales_date": "2026-11-26",
+      "actual": 6,
+      "predicted": 8.308064
+    },
+    {
+      "product_id": "W15T04",
+      "sales_date": "2026-11-27",
+      "actual": 8,
+      "predicted": 8.29406
+    },
+    {
+      "product_id": "W15T04",
+      "sales_date": "2026-11-28",
+      "actual": 6,
+      "predicted": 8.280056
+    },
+    {
+      "product_id": "W15T04",
+      "sales_date": "2026-11-29",
+      "actual": 10,
+      "predicted": 8.266051
+    },
+    {
+      "product_id": "W15T04",
+      "sales_date": "2026-11-30",
+      "actual": 4,
+      "predicted": 8.252047
+    },
+    {
+      "product_id": "W15T04",
+      "sales_date": "2026-12-01",
+      "actual": 6,
+      "predicted": 8.238043
+    },
+    {
+      "product_id": "W15T04",
+      "sales_date": "2026-12-02",
+      "actual": 6,
+      "predicted": 8.224039
+    },
+    {
+      "product_id": "W15T04",
+      "sales_date": "2026-12-03",
+      "actual": 5,
+      "predicted": 8.210035
+    },
+    {
+      "product_id": "W15T04",
+      "sales_date": "2026-12-04",
+      "actual": 11,
+      "predicted": 8.196031
+    },
+    {
+      "product_id": "W15T04",
+      "sales_date": "2026-12-05",
+      "actual": 12,
+      "predicted": 8.182027
+    },
+    {
+      "product_id": "W15T04",
+      "sales_date": "2026-12-06",
+      "actual": 8,
+      "predicted": 8.168023
+    },
+    {
+      "product_id": "W15T04",
+      "sales_date": "2026-12-07",
+      "actual": 5,
+      "predicted": 8.154018
+    },
+    {
+      "product_id": "W15T04",
+      "sales_date": "2026-12-08",
+      "actual": 15,
+      "predicted": 8.140014
+    },
+    {
+      "product_id": "W15T04",
+      "sales_date": "2026-12-09",
+      "actual": 14,
+      "predicted": 8.12601
+    },
+    {
+      "product_id": "W15T04",
+      "sales_date": "2026-12-10",
+      "actual": 5,
+      "predicted": 8.112006
+    },
+    {
+      "product_id": "W15T04",
+      "sales_date": "2026-12-11",
+      "actual": 8,
+      "predicted": 8.098002
+    },
+    {
+      "product_id": "W15T05",
+      "sales_date": "2026-11-24",
+      "actual": 3,
+      "predicted": 6.99374
+    },
+    {
+      "product_id": "W15T05",
+      "sales_date": "2026-11-25",
+      "actual": 2,
+      "predicted": 7.006506
+    },
+    {
+      "product_id": "W15T05",
+      "sales_date": "2026-11-26",
+      "actual": 4,
+      "predicted": 7.019272
+    },
+    {
+      "product_id": "W15T05",
+      "sales_date": "2026-11-27",
+      "actual": 3,
+      "predicted": 7.032039
+    },
+    {
+      "product_id": "W15T05",
+      "sales_date": "2026-11-28",
+      "actual": 6,
+      "predicted": 7.044805
+    },
+    {
+      "product_id": "W15T05",
+      "sales_date": "2026-11-29",
+      "actual": 10,
+      "predicted": 7.057571
+    },
+    {
+      "product_id": "W15T05",
+      "sales_date": "2026-11-30",
+      "actual": 3,
+      "predicted": 7.070337
+    },
+    {
+      "product_id": "W15T05",
+      "sales_date": "2026-12-01",
+      "actual": 1,
+      "predicted": 7.083103
+    },
+    {
+      "product_id": "W15T05",
+      "sales_date": "2026-12-02",
+      "actual": 7,
+      "predicted": 7.095869
+    },
+    {
+      "product_id": "W15T05",
+      "sales_date": "2026-12-03",
+      "actual": 7,
+      "predicted": 7.108635
+    },
+    {
+      "product_id": "W15T05",
+      "sales_date": "2026-12-04",
+      "actual": 9,
+      "predicted": 7.121401
+    },
+    {
+      "product_id": "W15T05",
+      "sales_date": "2026-12-05",
+      "actual": 6,
+      "predicted": 7.134167
+    },
+    {
+      "product_id": "W15T05",
+      "sales_date": "2026-12-06",
+      "actual": 4,
+      "predicted": 7.146933
+    },
+    {
+      "product_id": "W15T05",
+      "sales_date": "2026-12-07",
+      "actual": 12,
+      "predicted": 7.159699
+    },
+    {
+      "product_id": "W15T05",
+      "sales_date": "2026-12-08",
+      "actual": 8,
+      "predicted": 7.172466
+    },
+    {
+      "product_id": "W15T05",
+      "sales_date": "2026-12-09",
+      "actual": 2,
+      "predicted": 7.185232
+    },
+    {
+      "product_id": "W15T05",
+      "sales_date": "2026-12-10",
+      "actual": 9,
+      "predicted": 7.197998
+    },
+    {
+      "product_id": "W15T05",
+      "sales_date": "2026-12-11",
+      "actual": 7,
+      "predicted": 7.210764
+    },
+    {
+      "product_id": "W15T06",
+      "sales_date": "2026-11-24",
+      "actual": 1,
+      "predicted": 3.809468
+    },
+    {
+      "product_id": "W15T06",
+      "sales_date": "2026-11-25",
+      "actual": 6,
+      "predicted": 3.792071
+    },
+    {
+      "product_id": "W15T06",
+      "sales_date": "2026-11-26",
+      "actual": 3,
+      "predicted": 3.774675
+    },
+    {
+      "product_id": "W15T06",
+      "sales_date": "2026-11-27",
+      "actual": 1,
+      "predicted": 3.757278
+    },
+    {
+      "product_id": "W15T06",
+      "sales_date": "2026-11-28",
+      "actual": 3,
+      "predicted": 3.739881
+    },
+    {
+      "product_id": "W15T06",
+      "sales_date": "2026-11-29",
+      "actual": 10,
+      "predicted": 3.722485
+    },
+    {
+      "product_id": "W15T06",
+      "sales_date": "2026-11-30",
+      "actual": 4,
+      "predicted": 3.705088
+    },
+    {
+      "product_id": "W15T06",
+      "sales_date": "2026-12-01",
+      "actual": 7,
+      "predicted": 3.687692
+    },
+    {
+      "product_id": "W15T06",
+      "sales_date": "2026-12-02",
+      "actual": 0,
+      "predicted": 3.670295
+    },
+    {
+      "product_id": "W15T06",
+      "sales_date": "2026-12-03",
+      "actual": 1,
+      "predicted": 3.652898
+    },
+    {
+      "product_id": "W15T06",
+      "sales_date": "2026-12-04",
+      "actual": 7,
+      "predicted": 3.635502
+    },
+    {
+      "product_id": "W15T06",
+      "sales_date": "2026-12-05",
+      "actual": 4,
+      "predicted": 3.618105
+    },
+    {
+      "product_id": "W15T06",
+      "sales_date": "2026-12-06",
+      "actual": 10,
+      "predicted": 3.600709
+    },
+    {
+      "product_id": "W15T06",
+      "sales_date": "2026-12-07",
+      "actual": 1,
+      "predicted": 3.583312
+    },
+    {
+      "product_id": "W15T06",
+      "sales_date": "2026-12-08",
+      "actual": 4,
+      "predicted": 3.565915
+    },
+    {
+      "product_id": "W15T06",
+      "sales_date": "2026-12-09",
+      "actual": 4,
+      "predicted": 3.548519
+    },
+    {
+      "product_id": "W15T06",
+      "sales_date": "2026-12-10",
+      "actual": 6,
+      "predicted": 3.531122
+    },
+    {
+      "product_id": "W15T06",
+      "sales_date": "2026-12-11",
+      "actual": 6,
+      "predicted": 3.513725
+    }
+  ],
+  "forecasts": {
+    "W15T01": 14.380524,
+    "W15T02": 10.294132,
+    "W15T03": 9.396255,
+    "W15T04": 7.686142,
+    "W15T05": 6.36779,
+    "W15T06": 4.005743
+  },
+  "source": "Week 15 CSV; no database writes"
+}

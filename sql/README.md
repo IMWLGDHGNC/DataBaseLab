@@ -90,3 +90,7 @@ v1.0之后执行 [week10/migration.sql](week10/migration.sql) → [function.sql]
 3. [quality_check.sql](week15/quality_check.sql) 检查商品日唯一性、日期、时间划分及批次余额，用出库流水逐行核对销量，返回含完整行集的 JSON。
 
 运行步骤、查询示例及字段口径见[第15周说明](../docs/week15/README.md)。
+
+## 第16周销量预测
+
+在第15周样例库执行 [setup.sql](week16/setup.sql)，预测运行后执行 [verify.sql](week16/verify.sql)。运行顺序见[第16周说明](../docs/week16/README.md)。

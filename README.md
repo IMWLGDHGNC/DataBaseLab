@@ -50,6 +50,7 @@ DataBaseLab/
 | [第13周](docs/week13/README.md) / [验证结果](result/week13/README.md) | 锁等待、隔离级别、死锁、统一访问顺序和真实业务并发 |
 | [第14周](docs/week14/README.md) / [验证结果](result/week14/README.md) | 14 道业务问题、两轮自然语言转 SQL、逐题实测与提示迭代 |
 | [第15周](docs/week15/README.md) / [数据文件与检查](result/week15/README.md) | 独立样例库中 6 款茶饮的 90 天销量，训练集 432 行、测试集 108 行 |
+| [第16周](docs/week16/README.md) / [验证结果](result/week16/README.md) | 按商品预测次日销量、记录运行版本并计算补货建议 |
 | [第三阶段报告](docs/reports/第三阶段报告.md) | 第10至13周对象、实验流程、结果与组员补写入口 |
 | [组内分工](docs/submission/组内分工.md) / [ai_log.md](ai_log.md) | 实际贡献、AI辅助与审核记录 |
 

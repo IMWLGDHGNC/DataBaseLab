@@ -73,3 +73,7 @@ powershell.exe -NoProfile -File .\scripts\Invoke-LabSql.ps1 -Database $db -Input
 在已初始化 LocalDB 的环境从仓库根目录执行 `./scripts/Run-Week15.ps1`。脚本用 [Generate-Week15.py](Generate-Week15.py) 生成模拟历史，通过 SqlClient 装载并查询，再用 [Test-Week15.py](../tests/Test-Week15.py) 独立核对和导出。各次产物保存在 `output/week15/<本次库名>/`。数据生成及验算使用 Python 标准库，详见[第15周说明](../docs/week15/README.md)。
 
 直接运行 `python -X utf8 tests/Test-Week15.py` 可离线复核仓库中的三份 CSV 和质量摘要。可选的 [Plot-Week15.py](Plot-Week15.py) 从公开 CSV 重绘日销量图，需 Matplotlib 和微软雅黑字体，默认输出到 `output/week15/daily-sales.png`。
+
+## 第16周销量预测
+
+[train_predict.py](train_predict.py) 从 SQL Server 读取数据并写回预测与补货建议，也可从公开 CSV 离线复算。连接设置及取证步骤见[第16周说明](../docs/week16/README.md)。
