@@ -27,6 +27,8 @@ def linear_regression(days, sales):
 def analyze(records):
     groups = {}
     for record in records:
+        if any(record.get(field) is None or not str(record[field]).strip() for field in FIELDS):
+            raise ValueError('Missing or blank dataset field')
         row = {field: str(record[field]) for field in FIELDS}
         day = date.fromisoformat(row['sales_date'])
         index = (day - START).days + 1

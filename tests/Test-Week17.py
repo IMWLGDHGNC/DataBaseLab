@@ -4,6 +4,7 @@ import os
 from pathlib import Path
 import re
 import sys
+from uuid import uuid4
 import pyodbc
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -76,9 +77,10 @@ def replay():
     sku = next(x for x in forecast['recommendations'] if x['product_id'] == 'W15T06')
     check(sku['suggested_qty'] == 15 and sku['available_stock'] == 0, 'Unexpected shortage')
     # Newer failed, wrong-day and incomplete runs. The incomplete run contains the requested SKU.
-    execute("""DECLARE @bad uniqueidentifier=NEWID(), @other uniqueidentifier=NEWID();
+    fixtures = [str(uuid4()) for _ in range(3)]
+    execute("""DECLARE @bad uniqueidentifier=?, @other uniqueidentifier=?, @failed uniqueidentifier=?;
         INSERT dbo.prediction_run(run_id,finished_at,forecast_date,model_name,status,error_message)
-        VALUES(NEWID(),SYSUTCDATETIME(),'20261212','fixture','failed',N'test');
+        VALUES(@failed,SYSUTCDATETIME(),'20261212','fixture','failed',N'test');
         INSERT dbo.prediction_run(run_id,finished_at,forecast_date,model_name,status,
                                   history_start,history_end,row_count,data_sha256)
         SELECT v.id,SYSUTCDATETIME(),v.d,'fixture','succeeded',history_start,history_end,
@@ -89,16 +91,22 @@ def replay():
                safety_stock,suggested_qty FROM dbo.prediction_result
         CROSS JOIN (VALUES(@bad),(@other)) v(id)
         WHERE run_id=? AND (v.id=@other OR product_id='W15T06');""",
-        forecast['run_id'], forecast['run_id'])
-    execute("""CREATE TRIGGER dbo.w17_test_error ON dbo.restock_feedback AFTER INSERT AS
-               IF EXISTS (SELECT 1 FROM inserted WHERE outcome='received')
-                   THROW 51999,'Simulated failure after receipt.',1;""")
+        *fixtures, forecast['run_id'], forecast['run_id'])
     try:
-        attempt(error=51999)
+        execute("""CREATE TRIGGER dbo.w17_test_error ON dbo.restock_feedback AFTER INSERT AS
+                   IF EXISTS (SELECT 1 FROM inserted WHERE outcome='received')
+                       THROW 51999,'Simulated failure after receipt.',1;""")
+        try:
+            attempt(error=51999)
+        finally:
+            execute('DROP TRIGGER dbo.w17_test_error')
+        check(receipt_counts() == counts, 'Partial receipt after rollback')
+        attempt()
     finally:
-        execute('DROP TRIGGER dbo.w17_test_error')
-    check(receipt_counts() == counts, 'Partial receipt after rollback')
-    attempt()
+        execute("""DELETE dbo.prediction_result WHERE run_id IN (?,?,?);
+                   DELETE dbo.prediction_run WHERE run_id IN (?,?,?);""", *fixtures, *fixtures)
+    execute((ROOT / 'sql/week16/verify.sql').read_text(encoding='utf8'))
+    check(scalar('SELECT COUNT(*) FROM dbo.prediction_run') == 2, 'Unexpected test runs')
     attempt(error=51904)
     check(receipt_counts() == tuple(x + 1 for x in counts), 'Duplicate or missing receipt')
     row = cur.execute("""SELECT f.run_id,f.actual_qty,f.stock_before,f.stock_after,b.OnHandQty,

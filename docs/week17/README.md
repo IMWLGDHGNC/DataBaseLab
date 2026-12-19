@@ -45,7 +45,7 @@ python -X utf8 -B tests/Test-Week17.py
 if ($LASTEXITCODE) { throw 'Week 17 failed' }
 ```
 
-[第15周脚本](../../scripts/Run-Week15.ps1)生成[训练集和测试集](../week15/README.md)，应打印 `WEEK15_PASS`。[回放脚本](../../tests/Test-Week17.py)依次安装[第16周表](../../sql/week16/setup.sql)和[第17周事务](../../sql/week17/restock_transaction.sql)，调用两次[训练脚本](../../scripts/train_predict.py)的 `run`。无需预跑第16周命令。成功打印 `WEEK17_PASS` 和运行编号，查看 `output/week17/<运行编号>/report.json`。其中 baseline 和 forecast 是两次真实模型输出，另有三条用于测试筛选的模拟运行留在样例库中。
+[第15周脚本](../../scripts/Run-Week15.ps1)生成[训练集和测试集](../week15/README.md)，应打印 `WEEK15_PASS`。[回放脚本](../../tests/Test-Week17.py)依次安装[第16周表](../../sql/week16/setup.sql)和[第17周事务](../../sql/week17/restock_transaction.sql)，调用两次[训练脚本](../../scripts/train_predict.py)的 `run`。无需预跑第16周命令。成功打印 `WEEK17_PASS` 和运行编号，查看 `output/week17/<运行编号>/report.json`。其中 baseline 和 forecast 是两次真实模型输出，测试用的三条异常模拟运行按编号清理后，脚本再执行第16周 verify.sql，确认只留下两次真实预测。
 
 手动演示可在上述库执行以下查询。第一行会为库存充足的商品追加跳过记录。过程独立管理事务，调用端须启用自动提交，读完所有结果集，以最终反馈确认提交。
 
