@@ -35,4 +35,4 @@ python -X utf8 -B scripts/train_predict.py | Set-Content -Encoding UTF8 output/w
 | [prediction_run 和 prediction_result](../../sql/week16/setup.sql) | 运行状态、版本和每商品建议 |
 | [离线结果](../../result/week16/README.md) | 输入、测试集实际与预测值以及次日预测 |
 
-当前机器已复算模型，Windows SQL Server 写回和人工验收待确认。
+第17周已在 Windows SQL Server [验证两次写回](../../result/week17/README.md)，人工验收待确认。

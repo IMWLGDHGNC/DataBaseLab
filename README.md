@@ -1,6 +1,6 @@
-# DataBaseLab · 零食网店数据库应用 v2.0
+# DataBaseLab · 零食网店数据库应用 v3.0
 
-**v2.0 数据库及 Web 应用。** 第5–9周完成 ER 审查、规范化和 Web 应用，第10至13周完成数据库编程、业务事务和并发实验。第四阶段已完成第14周自然语言转 SQL 和第15周奶茶店模拟销量数据集。使用 **SQL Server 2022 + Flask + pymssql**。第14、15周人工审核已通过，第5至13周逐项审核待确认。
+**v3.0 数据调用与补货应用，沿用 v2.0 Web 业务。** 第5–9周完成 ER 审查、规范化和 Web 应用，第10至13周完成数据库编程、业务事务和并发实验。第四阶段已完成第14周自然语言转 SQL、第15周模拟销量数据集、第16周线性回归和第17周预测补货回放。使用 **SQL Server 2022 + Flask + pymssql**。第14、15周人工审核已通过，第5至13周及第16、17周人工审核待确认。
 
 ## 功能与流程
 
@@ -51,6 +51,7 @@ DataBaseLab/
 | [第14周](docs/week14/README.md) / [验证结果](result/week14/README.md) | 14 道业务问题、两轮自然语言转 SQL、逐题实测与提示迭代 |
 | [第15周](docs/week15/README.md) / [数据文件与检查](result/week15/README.md) | 独立样例库中 6 款茶饮的 90 天销量，训练集 432 行、测试集 108 行 |
 | [第16周](docs/week16/README.md) / [验证结果](result/week16/README.md) | 按商品预测次日销量、记录运行版本并计算补货建议 |
+| [第17周两类流程复现](docs/week17/README.md) / [第四阶段报告](docs/reports/第四阶段报告.md) | [课程原文](docs/course/第十七周任务讲解.md)、[实测反馈](result/week17/README.md)与[展示材料](docs/week17/展示.md) |
 | [第三阶段报告](docs/reports/第三阶段报告.md) | 第10至13周对象、实验流程、结果与组员补写入口 |
 | [组内分工](docs/submission/组内分工.md) / [ai_log.md](ai_log.md) | 实际贡献、AI辅助与审核记录 |
 

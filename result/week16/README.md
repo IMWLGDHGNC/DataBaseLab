@@ -11,7 +11,7 @@
 | W15T05 | 6.367790 | 7 |
 | W15T06 | 4.005743 | 5 |
 
-SQL Server 中的实际可售库存、建议量及运行 ID 由 [Windows 验收](../../docs/week16/README.md) 生成。当前证据包含离线预测，数据库运行待验收。
+SQL Server 中的实际可售库存、建议量及运行 ID 由 [Windows 验收](../../docs/week16/README.md) 生成。本页保留离线预测，[第17周记录](../week17/README.md)补充两次数据库运行证据，人工验收待确认。
 
 ```bash
 python -X utf8 -B scripts/train_predict.py --offline-csv result/week15/dataset.csv

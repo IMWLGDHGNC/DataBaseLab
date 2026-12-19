@@ -94,3 +94,7 @@ v1.0之后执行 [week10/migration.sql](week10/migration.sql) → [function.sql]
 ## 第16周销量预测
 
 在第15周样例库执行 [setup.sql](week16/setup.sql)，预测运行后执行 [verify.sql](week16/verify.sql)。运行顺序见[第16周说明](../docs/week16/README.md)。
+
+## 第17周预测补货
+
+在第16周建表后安装 [restock_transaction.sql](week17/restock_transaction.sql)。仅在独立模拟库按[复现步骤](../docs/week17/README.md)执行，沿用第12周验收过程。

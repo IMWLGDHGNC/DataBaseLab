@@ -77,3 +77,7 @@ powershell.exe -NoProfile -File .\scripts\Invoke-LabSql.ps1 -Database $db -Input
 ## 第16周销量预测
 
 [train_predict.py](train_predict.py) 从 SQL Server 读取数据并写回预测与补货建议，也可从公开 CSV 离线复算。连接设置及取证步骤见[第16周说明](../docs/week16/README.md)。
+
+## 第17周回放
+
+[自动化测试](../tests/Test-Week17.py)在新建的第15周库安装预测和补货对象，调用训练脚本、模拟隔离并验证回滚。依赖与运行顺序见[复现说明](../docs/week17/README.md)。

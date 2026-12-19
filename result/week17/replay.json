@@ -1,0 +1,274 @@
+{
+  "baseline": {
+    "data_sha256": "1b1f3d6e038a41e6afa2c82a75bd8c9eb6734f75c89cf12d164ecd0c8145396c",
+    "first_date": "2026-09-13",
+    "last_date": "2026-12-11",
+    "forecast_date": "2026-12-12",
+    "rows": 540,
+    "zero_sales_rows": 14,
+    "model": "OLS(day_index) per product v1",
+    "mae": 2.862888,
+    "forecasts": {
+      "W15T01": 14.380524,
+      "W15T02": 10.294132,
+      "W15T03": 9.396255,
+      "W15T04": 7.686142,
+      "W15T05": 6.36779,
+      "W15T06": 4.005743
+    },
+    "run_id": "fa2b5109-69b1-4030-b733-679aa7560384",
+    "recommendations": [
+      {
+        "product_id": "W15T01",
+        "available_stock": 158,
+        "safety_stock": 10,
+        "rounded_qty": 15,
+        "suggested_qty": 0
+      },
+      {
+        "product_id": "W15T02",
+        "available_stock": 142,
+        "safety_stock": 10,
+        "rounded_qty": 11,
+        "suggested_qty": 0
+      },
+      {
+        "product_id": "W15T03",
+        "available_stock": 113,
+        "safety_stock": 10,
+        "rounded_qty": 10,
+        "suggested_qty": 0
+      },
+      {
+        "product_id": "W15T04",
+        "available_stock": 85,
+        "safety_stock": 10,
+        "rounded_qty": 8,
+        "suggested_qty": 0
+      },
+      {
+        "product_id": "W15T05",
+        "available_stock": 57,
+        "safety_stock": 10,
+        "rounded_qty": 7,
+        "suggested_qty": 0
+      },
+      {
+        "product_id": "W15T06",
+        "available_stock": 34,
+        "safety_stock": 10,
+        "rounded_qty": 5,
+        "suggested_qty": 0
+      }
+    ],
+    "source": "SQL Server"
+  },
+  "forecast": {
+    "data_sha256": "1b1f3d6e038a41e6afa2c82a75bd8c9eb6734f75c89cf12d164ecd0c8145396c",
+    "first_date": "2026-09-13",
+    "last_date": "2026-12-11",
+    "forecast_date": "2026-12-12",
+    "rows": 540,
+    "zero_sales_rows": 14,
+    "model": "OLS(day_index) per product v1",
+    "mae": 2.862888,
+    "forecasts": {
+      "W15T01": 14.380524,
+      "W15T02": 10.294132,
+      "W15T03": 9.396255,
+      "W15T04": 7.686142,
+      "W15T05": 6.36779,
+      "W15T06": 4.005743
+    },
+    "run_id": "0f4ddbde-59e7-4f40-bdf6-b3d4e79d70a4",
+    "recommendations": [
+      {
+        "product_id": "W15T01",
+        "available_stock": 158,
+        "safety_stock": 10,
+        "rounded_qty": 15,
+        "suggested_qty": 0
+      },
+      {
+        "product_id": "W15T02",
+        "available_stock": 142,
+        "safety_stock": 10,
+        "rounded_qty": 11,
+        "suggested_qty": 0
+      },
+      {
+        "product_id": "W15T03",
+        "available_stock": 113,
+        "safety_stock": 10,
+        "rounded_qty": 10,
+        "suggested_qty": 0
+      },
+      {
+        "product_id": "W15T04",
+        "available_stock": 85,
+        "safety_stock": 10,
+        "rounded_qty": 8,
+        "suggested_qty": 0
+      },
+      {
+        "product_id": "W15T05",
+        "available_stock": 57,
+        "safety_stock": 10,
+        "rounded_qty": 7,
+        "suggested_qty": 0
+      },
+      {
+        "product_id": "W15T06",
+        "available_stock": 0,
+        "safety_stock": 10,
+        "rounded_qty": 5,
+        "suggested_qty": 15
+      }
+    ],
+    "source": "SQL Server"
+  },
+  "feedback": [
+    {
+      "attempt_id": 1,
+      "executed_at": "2026-12-19T11:57:02.1393739",
+      "forecast_date": "2026-12-12",
+      "product_id": "W15T06",
+      "run_id": null,
+      "predicted_qty": null,
+      "suggested_qty": null,
+      "actual_qty": 0,
+      "stock_before": null,
+      "stock_after": null,
+      "movement_id": null,
+      "outcome": "failed",
+      "reason": "51903 No complete successful forecast."
+    },
+    {
+      "attempt_id": 2,
+      "executed_at": "2026-12-19T11:57:02.2301920",
+      "forecast_date": "2026-12-12",
+      "product_id": "W15T01",
+      "run_id": "FA2B5109-69B1-4030-B733-679AA7560384",
+      "predicted_qty": 14.380524,
+      "suggested_qty": 0,
+      "actual_qty": 0,
+      "stock_before": 158,
+      "stock_after": 158,
+      "movement_id": null,
+      "outcome": "skipped",
+      "reason": "库存充足"
+    },
+    {
+      "attempt_id": 3,
+      "executed_at": "2026-12-19T11:57:02.2331597",
+      "forecast_date": "2026-12-12",
+      "product_id": "UNKNOWN",
+      "run_id": null,
+      "predicted_qty": null,
+      "suggested_qty": null,
+      "actual_qty": 0,
+      "stock_before": null,
+      "stock_after": null,
+      "movement_id": null,
+      "outcome": "failed",
+      "reason": "51901 Unknown replay product."
+    },
+    {
+      "attempt_id": 4,
+      "executed_at": "2026-12-19T11:57:02.2338698",
+      "forecast_date": "2026-12-11",
+      "product_id": "W15T06",
+      "run_id": null,
+      "predicted_qty": null,
+      "suggested_qty": null,
+      "actual_qty": 0,
+      "stock_before": null,
+      "stock_after": null,
+      "movement_id": null,
+      "outcome": "failed",
+      "reason": "51902 Date outside replay window."
+    },
+    {
+      "attempt_id": 5,
+      "executed_at": "2026-12-19T11:57:02.2557626",
+      "forecast_date": "2026-12-12",
+      "product_id": "W15T06",
+      "run_id": "FA2B5109-69B1-4030-B733-679AA7560384",
+      "predicted_qty": 4.005743,
+      "suggested_qty": 0,
+      "actual_qty": 0,
+      "stock_before": 0,
+      "stock_after": 0,
+      "movement_id": null,
+      "outcome": "failed",
+      "reason": "51905 Available stock changed. Rerun prediction."
+    },
+    {
+      "attempt_id": 7,
+      "executed_at": "2026-12-19T11:57:02.3393295",
+      "forecast_date": "2026-12-12",
+      "product_id": "W15T06",
+      "run_id": "0F4DDBDE-59E7-4F40-BDF6-B3D4E79D70A4",
+      "predicted_qty": 4.005743,
+      "suggested_qty": 15,
+      "actual_qty": 0,
+      "stock_before": 0,
+      "stock_after": 0,
+      "movement_id": null,
+      "outcome": "failed",
+      "reason": "51999 Simulated failure after receipt."
+    },
+    {
+      "attempt_id": 8,
+      "executed_at": "2026-12-19T11:57:02.3566901",
+      "forecast_date": "2026-12-12",
+      "product_id": "W15T06",
+      "run_id": "0F4DDBDE-59E7-4F40-BDF6-B3D4E79D70A4",
+      "predicted_qty": 4.005743,
+      "suggested_qty": 15,
+      "actual_qty": 15,
+      "stock_before": 0,
+      "stock_after": 15,
+      "movement_id": "RM2026121206",
+      "outcome": "received",
+      "reason": "按建议全量入库"
+    },
+    {
+      "attempt_id": 9,
+      "executed_at": "2026-12-19T11:57:02.3587129",
+      "forecast_date": "2026-12-12",
+      "product_id": "W15T06",
+      "run_id": "0F4DDBDE-59E7-4F40-BDF6-B3D4E79D70A4",
+      "predicted_qty": 4.005743,
+      "suggested_qty": 15,
+      "actual_qty": 0,
+      "stock_before": null,
+      "stock_after": null,
+      "movement_id": null,
+      "outcome": "failed",
+      "reason": "51904 Already received for this forecast day."
+    }
+  ],
+  "receipt": {
+    "ordered": 15,
+    "movement": 15,
+    "on_hand": 15,
+    "status": "已收货"
+  },
+  "queries": [
+    {
+      "round": 1,
+      "sqlServerVersion": "16.0.1000.6",
+      "sqlSha256": "1b3af8f0a6db48ec514b22537749156eb2b367b81d690af8970b4e1205f17522",
+      "executable": 14,
+      "correct": 14
+    },
+    {
+      "round": 2,
+      "sqlServerVersion": "16.0.1000.6",
+      "sqlSha256": "fd053058183c0da350abb2e0f6f724c449371178efeac320fbae23f3f891f416",
+      "executable": 14,
+      "correct": 14
+    }
+  ]
+}
